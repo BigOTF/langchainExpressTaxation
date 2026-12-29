@@ -1,16 +1,16 @@
-# Taxation AI API
+# Nigerian Tax Law API
 
-Ask questions about Nigerian tax law and get AI-generated answers based on the Nigeria Tax Act 2025 and related documents.
+Send a question about Nigerian tax law as JSON. The API retrieves passages from the Nigeria Tax Act 2025 and related documents, then returns an AI-generated answer with source references.
 
 **Base URL:** `https://langchainexpresstaxation-1.onrender.com`
 
-> Hosted on Render's free tier. After a period of inactivity the server sleeps, so the first request can take 30-60 seconds. Later requests are fast.
+> The first request after a period of inactivity may take longer while Render starts the service.
 
 ## Endpoints
 
 ### GET /
 
-Health check.
+Check that the service is running. To submit a question, use `POST /api/ask` below.
 
 ```bash
 curl https://langchainexpresstaxation-1.onrender.com/
